@@ -1,3 +1,5 @@
+> **Important**: The following instructions work with Movi [`v1.2.0`](https://github.com/mohsenzakeri/Movi/releases/tag/v1.2.0) or later.
+
 ## Assigning Documents
 
 Movi allows indexing reference sequences either from a list of FASTA files or a single FASTA file:
