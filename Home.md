@@ -1,5 +1,7 @@
 Welcome to the Movi wiki!
 
+- [Building a Movi index]().
 
-### Movi Color tutorial
-For multi-class classification with Movi Color, please see [this page](https://github.com/mohsenzakeri/Movi/wiki/Multi%E2%80%90class-classification-with-Movi-Color).
+- [Binary classification with Movi]().
+
+- [Multi-class classification with **Movi Color**](https://github.com/mohsenzakeri/Movi/wiki/Multi%E2%80%90class-classification-with-Movi-Color).
