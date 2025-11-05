@@ -4,4 +4,4 @@ Welcome to the Movi wiki!
 
 - [Binary classification with Movi]()
 
-- [Multi-class classification with **Movi Color**](https://github.com/mohsenzakeri/Movi/wiki/Multi%E2%80%90class-classification-with-Movi-Color)
+- [**Movi** Color (Multi‐class classification)](https://github.com/mohsenzakeri/Movi/wiki/Multi%E2%80%90class-classification-with-Movi-Color)
