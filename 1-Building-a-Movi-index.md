@@ -69,7 +69,8 @@ In case you want to be able to better debug this step, you should include `-k` f
 ./external_repos/pfp-thresholds-build/pfp_thresholds -f --compress -k --skip-parsing <fasta file>
 ```
 
-#### The splitting vector for special indexes
+**The splitting vector for special indexes**
+
 For special variants of index (the `split` and `constant` modes), Movi uses the [r-permute](https://github.com/drnatebrown/r-permute) implemented by Nate Brown, to get the splitting bit vector based on the strategy introduced by Nishimoto and Tabei. 
 
 ## The Movi build step
