@@ -1,13 +1,20 @@
 You can apply different classification schemes on the pseudo matching lengths produced by Movi to determine whether the read is found in the index or not.
 However, Movi implements the binary classification scheme adopted from the [SPUMONI](https://github.com/oma219/spumoni/tree/main) software written by Omar Y. Ahmed. More details about the classification strategy can be found in the [SPUMONI 2 paper](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-023-02958-1).
 
-To use the in-built classification scheme in Movi, you should first build the null database by running:
+### Building the null database
+To use the in-built classification scheme in Movi the null database is required. This database consists of multiple files:
 ```
-./movi null --index <index directory> --gen-reads
+null_reads.fasta
+movi.pml.nulldb
+movi.zml.nulldb
 ```
 
-Assuming that the valid reference fasta file exists in the index directory: `<index directory>/ref.fa`
+The null database files are built by default in Movi 2.0.0 or later version. However, if for any reason it's not there, first make sure the `ref.fa` exists in <index dir>, then run:
+```
+./movi null --index <index dir> --gen-reads
+```
 
+### The binary classification step
 Then you should pass the `--classify` flag to the query step:
 ```
 ./movi query --index <index directory> --read <reads file> --classify
