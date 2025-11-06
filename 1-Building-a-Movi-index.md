@@ -74,14 +74,17 @@ In case you want to be able to better debug this step, you should include `-k` f
 For special variants of index (the `split` and `constant` modes), Movi uses the [r-permute](https://github.com/drnatebrown/r-permute) implemented by Nate Brown, to get the splitting bit vector based on the strategy introduced by Nishimoto and Tabei. 
 
 ## The Movi build step
+
+### Building with `bin/movi-xxx` binaries
 If you have successfully built the `<fasta file>.bwt.heads`, `<fasta file>.bwt.len`, and `<fasta file>.thr_pos`, you can use one of the `movi-xxx` binaries (depending the index mode you choose) in the bin directory to run the build step separately. For example, you can build a `blocked-thresholds` index by running:
 ```
 ./bin/movi-blocked-thresholds build -f <fasta file> -i <index dir>
 ```
 
+### Building with main movi binary
 Alternatively, if you place the <fast file> and the `pfp` output file in the index directory, you can use the main `movi` binary to run the build step by skipping the preprocessing steps using: `--skip-prepare` and `--skip-pfp`
 
-For example, if your clean fasta is already prepared you put these files in the index directory first (note that the name of the fasta file has to be `ref.fa` in this scenario):
+For example, if you put have these files in the index directory (note that the name of the fasta file has to be `ref.fa` in this scenario):
 ```
 ref.fa
 ref.fa.bwt.heads
@@ -90,6 +93,6 @@ ref.fa.thr_pos
 ```
 Then, run:
 ```
-movi build -f dummy -i <index dir> --skip-prepare
+movi build -f dummy -i <index dir> --skip-prepare --skip-pfp
 ```
-Note that this binary assumes the prepared files are always in the <index dir> with the special naming format described above. So, it doesn't matter what you pass to the `-f` flag anymore.
+Note that this binary assumes the preprocessed files are always in the <index dir> with the special naming format described above. So, it doesn't matter what you pass to the `-f` flag anymore.
