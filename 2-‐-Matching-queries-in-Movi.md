@@ -1,4 +1,4 @@
-- Passing <output prefix> is optional. If it is not provided, the address of reads file will be used as the output prefix.
+- Passing `-o <output prefix>` is optional. If it is not provided, the address of reads file will be used as the output prefix.
 - If no query type is passed, the program computes pseudo matching lengths (pml). We show a full list of all the query types below.
 - `mem` and `kmer` queries require an `ftab` built in the `<index dir>`.
 - We recommend setting the `ftab-k` to 12 for the best balance between performance and memory usage.
